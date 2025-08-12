@@ -1,0 +1,23 @@
+body  {
+  background-image: url("../Images/pj1.jpg");
+  background-size: cover;
+  font-family:"relaway", sens-serif;
+	font-size:30px;
+	font-weight:normal;
+	margin: 10px;
+	color: white;
+}
+
+.cont{
+	width: 80%;
+	margin:auto;
+	text-align: center;
+}
+
+.cont2{
+	position: absolute;
+	left: 0;
+	top: 530px;
+	font-size:20px;
+}
+
